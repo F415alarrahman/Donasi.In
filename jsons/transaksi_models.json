@@ -1,0 +1,8 @@
+{
+  "donation_id": 43,
+  "order_id": "DON-43-1771682159",
+  "snap_token": "4587c002-4f8b-42a9-8f2b-dba96748222e",
+  "redirect_url": "https://app.sandbox.midtrans.com/snap/v4/redirection/4587c002-4f8b-42a9-8f2b-dba96748222e",
+  "amount_idr": 500000,
+  "campaign_id": 36
+}

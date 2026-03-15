@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "page": 1,
+    "per_page": 10,
+    "total": 17,
+    "total_pages": 2,
+    "scope": "CREATOR"
+  },
+  "items": [
+    {
+      "campaign_id_db": 29,
+      "category_id": 1,
+      "creator_user_id": 13,
+      "title": "Donasi A bru",
+      "slug": "donasi-a-bru-7",
+      "description": "Deskripsi Donasi A",
+      "target_idr": 1000000000,
+      "collected_idr": 0,
+      "start_at": "2026-02-22 00:00:00",
+      "end_at": "2026-02-28 10:00:00",
+      "status": "PROCESSING",
+      "cover_image_url": "https://apidonasi.faisalarrp.online/upload/camp_20260221_070148_d8739d63.png",
+      "onchain": {
+        "chain_name": "sepolia",
+        "contract_address": "0x79BB3F8076bAAeF3d6a0e401fa35a877b54D33c9",
+        "campaign_id_onchain": 0,
+        "tx_hash": "0x7871c07cf99520ce4a30ecf963ad8fd241f306b68b1166e7c83f4c9c7c4c33c4",
+        "onchain_error": "",
+        "error_message": ""
+      },
+      "created_at": "2026-02-21 07:01:48",
+      "updated_at": "2026-02-21 07:01:48"
+    }
+  ]
+}

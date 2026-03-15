@@ -1,0 +1,42 @@
+
+        {
+            "campaign": {
+                "campaign_id_db": 29,
+                "category_id": 1,
+                "creator_user_id": 13,
+                "title": "Donasi A bru",
+                "slug": "donasi-a-bru-7",
+                "description": "Deskripsi Donasi A",
+                "target_idr": 1000000000,
+                "collected_idr": 0,
+                "start_at": "2026-02-22 00:00:00",
+                "end_at": "2026-02-28 10:00:00",
+                "cover_image_url": "https://apidonasi.faisalarrp.online/upload/camp_20260221_070148_d8739d63.png",
+                "chain_name": "sepolia",
+                "contract_address": "0x79BB3F8076bAAeF3d6a0e401fa35a877b54D33c9",
+                "campaign_id_onchain": null,
+                "tx_hash": "0x7871c07cf99520ce4a30ecf963ad8fd241f306b68b1166e7c83f4c9c7c4c33c4",
+                "status": "PROCESSING"
+            },
+            "upload": {
+                "uploaded": true,
+                "file_name": "camp_20260221_070148_d8739d63.png",
+                "public_url": "https://apidonasi.faisalarrp.online/upload/camp_20260221_070148_d8739d63.png"
+            },
+            "onchain": {
+                "chain_id": 11155111,
+                "from_address": "0x8D7fc084C47337D5938BC52664211390F30da357",
+                "gas_limit": 300000,
+                "gas_price_gwei": 20
+            },
+            "auto_sync": {
+                "attempted": true,
+                "mined": false,
+                "found_event": false,
+                "campaign_id_onchain": null,
+                "block_number": null,
+                "note": null
+            },
+            "next_step": "Hit sync_campaign.php kalau beberapa detik lagi tx sudah mined."
+        }
+ 

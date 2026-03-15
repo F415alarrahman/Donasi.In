@@ -1,0 +1,47 @@
+{
+  "order_id": "DON-43-1771682159",
+  "donation_id": 43,
+  "payment_id": 41,
+  "amount_idr": 0,
+  "donation_status": "PENDING",
+  "campaign": {
+    "campaign_id_db": 36,
+    "campaign_id_onchain": 28,
+    "title": "aktif pls",
+    "description": "pls",
+    "cover_image_url": "https://apidonasi.faisalarrp.online/upload/camp_20260221_153801_d42f1ae3.png",
+    "target_idr": 20,
+    "collected_idr": 0,
+    "start_at": "2026-02-21 15:37:00",
+    "end_at": "2026-02-27 15:37:00",
+    "status": "ACTIVE",
+    "chain_name": "sepolia",
+    "contract_address": "0x79BB3F8076bAAeF3d6a0e401fa35a877b54D33c9"
+  },
+  "onchain_receipt": {
+    "status": "PENDING",
+    "error_message": null,
+    "provider": null,
+    "reference": null,
+    "reference_hash": null,
+    "receipt_id": "",
+    "record_tx_hash": null,
+    "block_number": null,
+    "recorded_at": null
+  },
+  "claim": {
+    "claim_status": "NOT_CLAIMED",
+    "claim_tx_hash": null,
+    "claimed_wallet_address": null,
+    "claimed_at": null,
+    "can_claim": false
+  },
+  "nft": {
+    "nft_status": "NOT_MINTED",
+    "can_mint": false,
+    "token_id": null,
+    "wallet_address": null,
+    "mint_tx_hash": null,
+    "minted_at": null
+  }
+}

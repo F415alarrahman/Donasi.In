@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "page": 1,
+    "per_page": 10,
+    "total": 27,
+    "total_pages": 3,
+    "filter_status": null
+  },
+  "items": [
+    {
+      "id": 39,
+      "category_id": 3,
+      "creator_user_id": 23,
+      "title": "Donasi Gempa Bumi",
+      "slug": "donasi-gempa-bumi",
+      "description": "Donasi gempa bumi di indonesia",
+      "cover_image_url": "https://apidonasi.faisalarrp.online/upload/camp_20260221_172338_b465dcd8.jpg",
+      "target_idr": 10000000,
+      "collected_idr": 0,
+      "progress_percent": 0,
+      "days_left": 7,
+      "start_at": "2026-02-21 16:19:00",
+      "end_at": "2026-02-28 16:19:00",
+      "status": "ACTIVE",
+      "chain_name": "sepolia",
+      "contract_address": "0x79BB3F8076bAAeF3d6a0e401fa35a877b54D33c9",
+      "campaign_id_onchain": 31,
+      "created_at": "2026-02-21 16:20:29",
+      "updated_at": "2026-02-21 17:23:38"
+    }
+  ]
+}

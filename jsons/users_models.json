@@ -1,0 +1,16 @@
+{
+  "id": 0,
+  "name": "",
+  "email": "",
+  "role": "",
+  "creator_status": "",
+  "creator_requested_at": "",
+  "creator_approved_at": "",
+  "creator_note": "",
+  "is_email_verified": 0,
+  "last_login_at": "",
+  "created_at": "",
+  "updated_at": "",
+  "login_token": "",
+  "expired_at": ""
+}
