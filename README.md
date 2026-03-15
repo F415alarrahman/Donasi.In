@@ -58,6 +58,14 @@ Selain itu, Donasi.In memanfaatkan **NFT sebagai sertifikat digital kontribusi d
 
 ---
 
+## 🚀 Live Demo
+
+Akses aplikasi Donasi.In secara langsung:
+
+👉 **https://donasiapps.faisalarrp.online/**
+
+---
+
 # Akun Demo
 
 Gunakan akun berikut untuk mencoba aplikasi:
